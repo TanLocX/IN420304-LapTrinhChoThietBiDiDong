@@ -1,0 +1,16 @@
+# IN4203 · Lập trình cho thiết bị di động (MAD)
+
+Repository lưu trữ bài thực hành, dự án mẫu và bài tập học phần **IN4203 · Lập trình cho thiết bị di động** (React Native + Expo + TypeScript).
+
+## Cấu trúc thư mục
+
+- [`CafeGanToi/`](./CafeGanToi/) — Dự án mẫu xuyên suốt từ Bài 1 đến Bài 10 (*Cà phê gần tôi*).
+  - **Bài 1**: Khởi tạo dự án Expo + màn hình Hello World (`App.tsx`).
+
+## Cách chạy dự án
+
+```bash
+cd CafeGanToi
+npm install
+npx expo start
+```

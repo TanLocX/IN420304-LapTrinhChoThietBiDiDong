@@ -6,6 +6,7 @@ Repository lưu trữ bài thực hành, dự án mẫu và bài tập học ph�
 
 - [`CafeGanToi/`](./CafeGanToi/) — Dự án mẫu xuyên suốt từ Bài 1 đến Bài 10 (*Cà phê gần tôi*).
   - **Bài 1**: Khởi tạo dự án Expo + màn hình Hello World (`App.tsx`).
+  - **Bài 2**: Component `CafeCard`, `props` và `useState` (`types.ts`, `components/CafeCard.tsx`, `App.tsx`).
 
 ## Cách chạy dự án
 

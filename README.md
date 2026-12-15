@@ -8,6 +8,7 @@ Repository lưu trữ bài thực hành, dự án mẫu và bài tập học ph�
   - **Bài 1**: Khởi tạo dự án Expo + màn hình Hello World (`App.tsx`).
   - **Bài 2**: Component `CafeCard`, `props` và `useState` (`types.ts`, `components/CafeCard.tsx`, `App.tsx`).
   - **Bài 3**: Flexbox, `theme.ts` dùng chung và bố cục responsive 1–2 cột (`theme.ts`, `components/CafeCard.tsx`, `App.tsx`).
+  - **Bài 4**: Điều hướng giữa các màn hình với React Navigation (Tab + Stack), truyền tham số và `FavoritesContext` (`types.ts`, `data/cafes.ts`, `context/FavoritesContext.tsx`, `navigation/AppNavigator.tsx`, `screens/*`, `components/CafeCard.tsx`, `App.tsx`).
 
 ## Cách chạy dự án
 

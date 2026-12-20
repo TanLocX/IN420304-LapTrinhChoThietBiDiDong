@@ -11,6 +11,7 @@ Repository lưu trữ bài thực hành, dự án mẫu và bài tập học ph�
   - **Bài 4**: Điều hướng giữa các màn hình với React Navigation (Tab + Stack), truyền tham số và `FavoritesContext` (`types.ts`, `data/cafes.ts`, `context/FavoritesContext.tsx`, `navigation/AppNavigator.tsx`, `screens/*`, `components/CafeCard.tsx`, `App.tsx`).
   - **Bài 5**: Hiển thị danh sách với `FlatList`, tìm kiếm, lọc theo tag, sắp xếp, kéo để làm mới và API giả (`services/api.ts`, `components/Chip.tsx`, `screens/HomeScreen.tsx`).
   - **Bài 6**: Hiển thị tiến độ với `SkeletonCard`, `ProgressBar`, tải theo trang (`fetchCafesPage`) và `FeaturedCarousel` kèm `PaginationDots` (`services/api.ts`, `components/ProgressBar.tsx`, `components/SkeletonCard.tsx`, `components/PaginationDots.tsx`, `components/FeaturedCarousel.tsx`, `screens/HomeScreen.tsx`).
+  - **Bài 7**: Định vị và bản đồ với `expo-location`, công thức khoảng cách Haversine, chip sắp xếp "Gần tôi" và tab `MapScreen` dùng `react-native-maps` (`hooks/useUserLocation.ts`, `utils/distance.ts`, `screens/MapScreen.tsx`, `screens/HomeScreen.tsx`, `components/CafeCard.tsx`, `navigation/AppNavigator.tsx`, `types.ts`).
 
 ## Cách chạy dự án
 

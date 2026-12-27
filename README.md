@@ -13,6 +13,7 @@ Repository lưu trữ bài thực hành, dự án mẫu và bài tập học ph�
   - **Bài 6**: Hiển thị tiến độ với `SkeletonCard`, `ProgressBar`, tải theo trang (`fetchCafesPage`) và `FeaturedCarousel` kèm `PaginationDots` (`services/api.ts`, `components/ProgressBar.tsx`, `components/SkeletonCard.tsx`, `components/PaginationDots.tsx`, `components/FeaturedCarousel.tsx`, `screens/HomeScreen.tsx`).
   - **Bài 7**: Định vị và bản đồ với `expo-location`, công thức khoảng cách Haversine, chip sắp xếp "Gần tôi" và tab `MapScreen` dùng `react-native-maps` (`hooks/useUserLocation.ts`, `utils/distance.ts`, `screens/MapScreen.tsx`, `screens/HomeScreen.tsx`, `components/CafeCard.tsx`, `navigation/AppNavigator.tsx`, `types.ts`).
   - **Bài 8**: Thu thập đầu vào với form đặt bàn (`TextInput`, `DateTimePicker`, `Switch`, `Chip`, `KeyboardAvoidingView`), kiểm tra dữ liệu (`validateBooking`) và `BookingsContext` (`context/BookingsContext.tsx`, `utils/validate.ts`, `screens/BookingScreen.tsx`, `screens/DetailScreen.tsx`, `screens/ProfileScreen.tsx`, `navigation/AppNavigator.tsx`, `App.tsx`, `types.ts`).
+  - **Bài 9**: Màn hình Modal với hộp thoại xác nhận (`ConfirmModal`), thông báo tự ẩn (`ToastContext`), bảng hành động kéo từ dưới lên (`ActionSheet`) khi nhấn giữ thẻ và `Alert` xác nhận xóa tất cả yêu thích (`components/ConfirmModal.tsx`, `components/ActionSheet.tsx`, `context/ToastContext.tsx`, `context/FavoritesContext.tsx`, `components/CafeCard.tsx`, `screens/BookingScreen.tsx`, `screens/FavoritesScreen.tsx`, `screens/HomeScreen.tsx`, `App.tsx`).
 
 ## Cách chạy dự án
 
